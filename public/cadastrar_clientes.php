@@ -1,6 +1,9 @@
 <?php
 
 include '../infra/connection.php';
+$clientes = mysqli_query($conexao, "SELECT id, nome FROM clientes ORDER BY nome");
+
+
 if(!isset($conexao) || $conexao === false) {
     die("Erro: Conexão com o banco de dados não estabelecida.");
 }
@@ -68,7 +71,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
             <table>
 
                 <tr>
-                    
+                    <th>ID</th>
                     <th>Nome</th>
 
 
