@@ -2,7 +2,7 @@
 
 $host = "localhost";
 $user = "root";
-$senha = "root";
+$senha = "";
 $banco = "animais_clinica";
 
 $conexao = new mysqli($host, $user, $senha, $banco);

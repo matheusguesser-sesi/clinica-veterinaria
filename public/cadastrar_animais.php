@@ -136,11 +136,11 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
                         </td>
 
                         <td>
-                            <a href="public/editar_animal.php?id=<?php echo $animal["id"]; ?>">
+                            <a href="editar_animais.php?id=<?php echo $animal["id"]; ?>">
                                 Editar
                             </a>
 
-                            <a href="public/excluir_animal.php?id=<?php echo $animal["id"]; ?>"
+                            <a href="excluir_animais.php?id=<?php echo $animal["id"]; ?>"
                                onclick="return confirm('Tem certeza que deseja excluir este animal?');">
                                 Excluir
                             </a>
