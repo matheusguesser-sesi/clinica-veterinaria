@@ -90,11 +90,11 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
                         </td>
 
                         <td>
-                            <a href="public/editar_cliente.php?id=<?php echo $cliente["id"]; ?>">
+                            <a href="editar_clientes.php?id=<?php echo $cliente["id"]; ?>">
                                 Editar
                             </a>
 
-                            <a href="public/excluir_cliente.php?id=<?php echo $cliente["id"]; ?>"
+                            <a href="excluir_clientes.php?id=<?php echo $cliente["id"]; ?>"
                                onclick="return confirm('Tem certeza que deseja excluir este cliente?');">
                                 Excluir
                             </a>
