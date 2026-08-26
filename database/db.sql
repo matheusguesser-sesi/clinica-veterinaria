@@ -1,6 +1,6 @@
-CREATE DATABASE clinica_animais;
+CREATE DATABASE animais_clinica;
 
-USE clinica_animais;
+USE animais_clinica;
 
 CREATE TABLE clientes (
     id INT AUTO_INCREMENT PRIMARY KEY,
